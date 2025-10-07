@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url('https://hosmed.jesusdelnorte.com.pe/build/assets/bg-login-303f094f.jpg');
+  background-size: cover;
+  background-position: center;
+  font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 700px;
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  background: #fff;
+  position: relative;
+}
+
+.form-box {
+  display: flex;
+  width: 200%;
+  transition: transform 0.5s ease;
+}
+
+.form {
+  width: 50%;
+  padding: 30px;
+}
+
+.login {
+  text-align:start;
+  margin-bottom: 20px;
+  margin-left: 10%;
+}
+
+label {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="submit"] {
+  width: 40%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+}
+
+input[type="submit"] {
+  background-color: #2196f3;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+p {
+  text-align: start;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+a {
+  color: #2196f3;
+  text-decoration: none;
+}
+
+.register {
+  text-align:start;
+  margin-bottom: 20px;
+  margin-left: 5%;
+}
+
+.form login-form {
+  
+}
+
+
+.element.style {
+    padding-top: 60px;
+}
+
+#log {
+  padding-top: 60px;
+}
